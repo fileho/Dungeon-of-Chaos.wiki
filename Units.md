@@ -65,5 +65,15 @@ It will find an `EnemyAttack` prefab as its child and use it. However, the code 
 
 **TODO:** Wake up logic -> another `SciptableObject` to allow different behavior for different enemines
 
+### Loot
+Loot derived from ILoot. For now, there is only one `Loot` script. It takes a list of `GameObject prefab` and `double weight`, picks one of them uniformly according to weights, and instantiates it when `Enemy` dies.
+
+For now, the only meaningful loot is `Essence`. It restores HP, mana, or stamina based on its type on pickup. The `Essence` will despawn after some time.
+
+**TODO:** Add EXP - to loot? or directly to `Enemy` might be better if loot will be the same for most enemies? Maybe enable dropping more items, maybe add guaranteed drops, maybe change essence dropping to consider player needs - low HP -> higher change for HP essence.
+
+**NOTE:** It makes sense to derive another more complex script to handle `Elites` and `Bosses`.
+
+
 ## Boss
 **TODO**
