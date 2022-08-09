@@ -39,7 +39,7 @@ We don't need to save enemies as they will be respawned.
 
 Might need to save killed enemies to reduce XP gain in killing them again. 
 
-## Chest
+## Chests
 **TODO** after MVP
 
 ## Traps
