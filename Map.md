@@ -23,22 +23,6 @@ On press of **F** it will set a respawn point to this `Checkpoint` and refill HP
 
 **TODO** on interaction pause the game and show `Character Progression Canvas` when it is created. 
 
-## Saves
-
-Respawn is achieved by loading the scene again. Therefore, we need to save all things that should change.
-
-`Save` is a `ScriptableObject`. There is a `SaveSystem` singleton to access the current `Save`.
-
-Things to save
-* `Character` position
-* equipped skills
-* Collected loot (chests) -> don't respawn it again
-
-`Stats` should be stored directly in a `ScriptableObject`.
-We don't need to save enemies as they will be respawned. 
-
-Might need to save killed enemies to reduce XP gain in killing them again. 
-
 ## Chests
 **TODO** after MVP
 
