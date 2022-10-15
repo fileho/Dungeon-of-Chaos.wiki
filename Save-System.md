@@ -1,4 +1,4 @@
-# SaveSystem
+# Save System
 
 The `SaveSystem` is responsible for saving and loading game progress.
 
@@ -10,7 +10,7 @@ The `Save()` should be called when the player rests at the `Checkpoint`. The `Lo
 
 Internally the `SaveSystem` uses a `BinaryFormatter` to write data into a file. All data to be saved needs to be in a `SaveData` class.
 
-## SaveData
+## Save Data
 
 `SaveData` contains several members - all of them are classes with raw data (these classes have to be `[System.Serializable]`)
 
@@ -23,7 +23,7 @@ Those data are
 
 For adding new data to save -> add a member to `SaveData` and implement `Save()` and `Load()` functions for converting between the raw saved data and the state of the class to be saved.
 
-## SaveSlots
+## Save Slots
 
 `SaveSystem` supports several save slots. These work by saving the index of the current save slot into a different file. When the current save is queried, we will use this index as a part of the path to the given file.
 
